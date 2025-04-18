@@ -227,7 +227,7 @@ Los bucles son un tipo de herramienta que nos permiten automatizar tareas que se
 >     `// 1`
 >     `// rojo`
 
-> ### while loop
+> ### 4. while loop
 
 > El bucle **while** empieza por evaluar la condición. Si la condición es verdadera (devuelve true), entonces las sentencias son ejecutadas. Si la condición es falsa (devuelve false), entonces las sentencias no son ejecutadas. Luego el bucle finaliza.
 
@@ -294,7 +294,7 @@ Los bucles son un tipo de herramienta que nos permiten automatizar tareas que se
 >     `i++;`
 > `}`
 
-> ### Do...while loop
+> ### 5. Do...while loop
 
 > El bucle  **do...while** está cercanamente relacionado al bucle **while** . En el bucle  **do...while** , la condición se evalúa al final.
 
