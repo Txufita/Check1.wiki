@@ -1,6 +1,7 @@
 
 ># 1. ¿Qué tipo de bucles hay en JS?
 
+![](https://atareao.es/wp-content/uploads/2019/06/bucles-en-bash.jpg)
 
 > En JavaScript los bucles (loops) son utilizados para realizar tareas repetitivas en base a una condición. Las condiciones típicamente devuelven true (verdadero) o false(falso) al ser evaluados. El bucle continuará ejecutándose hasta que la condición devuelva  false.
 Los bucles son un tipo de herramienta que nos permiten automatizar tareas que se van a repetir un número de veces -conocidas o no- dentro de una parte del programa.
